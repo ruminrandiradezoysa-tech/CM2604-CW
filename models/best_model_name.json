@@ -1,0 +1,8 @@
+{
+  "best_model": "KNN",
+  "best_params": {
+    "metric": "manhattan",
+    "n_neighbors": 31,
+    "weights": "uniform"
+  }
+}
