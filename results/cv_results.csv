@@ -1,0 +1,7 @@
+Model,Setting,accuracy_mean,accuracy_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,roc_auc_mean,roc_auc_std
+KNN,Baseline,0.771,0.0186,0.5786,0.0437,0.5151,0.024,0.5446,0.0301,0.779,0.0173
+Logistic Regression,Baseline,0.804,0.009,0.667,0.0245,0.5237,0.0353,0.586,0.0244,0.8472,0.0113
+Random Forest,Baseline,0.789,0.0103,0.64,0.0312,0.4702,0.0123,0.542,0.0176,0.8259,0.0107
+KNN,Tuned,0.7993,0.0076,0.6416,0.0263,0.5565,0.0159,0.5954,0.0071,0.8346,0.0098
+Logistic Regression,Tuned,0.8037,0.0093,0.6644,0.0241,0.5271,0.0369,0.5871,0.0256,0.8473,0.0116
+Random Forest,Tuned,0.8009,0.014,0.6755,0.044,0.4836,0.019,0.5633,0.0256,0.8452,0.0112
