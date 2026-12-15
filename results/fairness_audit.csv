@@ -1,0 +1,19 @@
+Group,Attribute,Model,n,Actual churn rate,Predicted churn rate,Recall (TPR),False positive rate,Precision
+Female,gender,KNN,687.0,0.281,0.239,0.528,0.126,0.622
+Male,gender,KNN,722.0,0.251,0.235,0.536,0.135,0.571
+Gap (max - min),gender,KNN,,0.03,0.003,0.007,0.009,0.051
+Female,gender,Logistic Regression,687.0,0.281,0.217,0.518,0.099,0.671
+Male,gender,Logistic Regression,722.0,0.251,0.204,0.536,0.092,0.66
+Gap (max - min),gender,Logistic Regression,,0.03,0.013,0.018,0.007,0.011
+Female,gender,Random Forest,687.0,0.281,0.202,0.513,0.081,0.712
+Male,gender,Random Forest,722.0,0.251,0.195,0.508,0.091,0.652
+Gap (max - min),gender,Random Forest,,0.03,0.007,0.005,0.01,0.06
+Not senior,SeniorCitizen,KNN,1187.0,0.233,0.195,0.493,0.104,0.589
+Senior,SeniorCitizen,KNN,222.0,0.441,0.464,0.643,0.323,0.612
+Gap (max - min),SeniorCitizen,KNN,,0.209,0.269,0.15,0.218,0.023
+Not senior,SeniorCitizen,Logistic Regression,1187.0,0.233,0.176,0.489,0.081,0.646
+Senior,SeniorCitizen,Logistic Regression,222.0,0.441,0.392,0.633,0.202,0.713
+Gap (max - min),SeniorCitizen,Logistic Regression,,0.209,0.216,0.144,0.12,0.067
+Not senior,SeniorCitizen,Random Forest,1187.0,0.233,0.171,0.489,0.075,0.665
+Senior,SeniorCitizen,Random Forest,222.0,0.441,0.347,0.571,0.169,0.727
+Gap (max - min),SeniorCitizen,Random Forest,,0.209,0.176,0.082,0.095,0.062
